@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/f8_tin_tuc.iml" filepath="$PROJECT_DIR$/f8_tin_tuc.iml" />
+      <module fileurl="file://$PROJECT_DIR$/android/f8_tin_tuc_android.iml" filepath="$PROJECT_DIR$/android/f8_tin_tuc_android.iml" />
+    </modules>
+  </component>
+</project>

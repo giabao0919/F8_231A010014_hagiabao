@@ -1,0 +1,29 @@
+name: f8_tin_tuc
+description: "Lab F8 - Đọc dữ liệu từ API, quản lý trạng thái, build APK"
+publish_to: 'none'
+ 
+# Số trước dấu + là versionName, số sau là versionCode của Android.
+# Mỗi lần nộp bản mới phải TĂNG số sau dấu +, nếu không máy từ chối cài đè.
+version: 1.0.0+1
+ 
+environment:
+  sdk: ^3.9.0
+ 
+dependencies:
+  flutter:
+    sdk: flutter
+ 
+  # Gói gọi HTTP chính thức của nhóm Dart. Đủ dùng cho GET/POST đơn giản.
+  # Dự án lớn hơn thường chuyển sang dio (có interceptor, timeout mặc định,
+  # hủy yêu cầu) — nguyên lý vẫn y hệt.
+  http: ^1.2.2
+ 
+  cupertino_icons: ^1.0.8
+ 
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+ 
+flutter:
+  uses-material-design: true
